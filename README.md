@@ -25,7 +25,7 @@ relais est un serveur Python sans dépendance, rotation de modèles et quota mes
 
 [thinky.fr](https://thinky.fr) · [Code source](https://github.com/AlexisLD-DEV/thinky)
 
-![La chambre de pensée](https://raw.githubusercontent.com/AlexisLD-DEV/thinky/master/docs/captures/scene.jpg)
+![La chambre de pensée](https://raw.githubusercontent.com/AlexisLD-DEV/thinky/master/docs/captures/hero.jpg)
 
 ---
 
