@@ -10,12 +10,31 @@ que supposée.
 
 ---
 
-## Projets
+## Projet à la une
+
+### thinky — une chambre de pensée
+
+Une pièce close, un agent de verre qui lévite, une question à laquelle il doit répondre. L'agent ne
+se dérobe pas : on lui demande s'il faut sauver un enfant ou un adulte, il tranche. Chaque réponse
+s'écrit sur le panneau mural et la chambre se dégrade un peu. **520 dilemmes** sur onze thèmes, une
+humeur qui oriente réellement la réponse, un historique public filtrable.
+
+La page est **un seul fichier HTML** de 1,24 Mo : scène three.js (8 draw calls, 328 triangles, trois
+post-passes), avatar de verre, panneau mural 3D, atlas de 97 glyphes dessiné pour l'occasion. Le
+relais est un serveur Python sans dépendance, rotation de modèles et quota mesurés.
+
+[thinky.fr](https://thinky.fr) · [Code source](https://github.com/AlexisLD-DEV/thinky)
+
+![La chambre de pensée](https://raw.githubusercontent.com/AlexisLD-DEV/thinky/master/docs/captures/scene.jpg)
+
+---
+
+## Autres projets
 
 ### EasyPZ — plateforme de quiz d'anglais pour les classes
 Catalogue, mode entraînement, espace enseignant et sessions en direct avec correction immédiate.
 React 19 et TypeScript en mode strict, Cloudflare Workers avec D1 et R2, tests de bout en bout avec
-Playwright. Le dépôt est public et documenté : c'est celui qui vaut la lecture.
+Playwright.
 
 [Dépôt](https://github.com/AlexisLD-DEV/easypz) · [Site](https://easypz.fr) · [Fiche projet](https://alexisld.fr/projets/easypz/)
 
@@ -49,8 +68,8 @@ Toutes les fiches projet : [alexisld.fr/projets](https://alexisld.fr/projets/)
 
 ## Outils du quotidien
 
-`React` `TypeScript` `Vite` `Node.js` `Cloudflare Workers / Pages / D1 / R2` `Webflow` `Airtable`
-`Make` `API REST` `Playwright` `GitHub Actions` `Lighthouse`
+`React` `TypeScript` `Vite` `Node.js` `three.js` `Cloudflare Workers / Pages / D1 / R2` `Python`
+`Webflow` `Airtable` `Make` `API REST` `Playwright` `GitHub Actions` `Lighthouse`
 
 ---
 
@@ -66,7 +85,9 @@ Toutes les fiches projet : [alexisld.fr/projets](https://alexisld.fr/projets/)
 I take web products from a written brief to something people actually use: React and TypeScript
 interfaces, data and automation through APIs, deployment measured rather than assumed.
 
-Public repositories: [EasyPZ](https://github.com/AlexisLD-DEV/easypz) — English quiz platform for
-schools.
+Featured: [thinky](https://github.com/AlexisLD-DEV/thinky) — a thinking chamber where a glass agent
+answers 520 moral dilemmas, built as a single-file three.js page served by a dependency-free Python
+relay. Public repositories also include [EasyPZ](https://github.com/AlexisLD-DEV/easypz), an English
+quiz platform for schools.
 
 </details>
