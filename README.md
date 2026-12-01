@@ -51,7 +51,7 @@ Playwright.
 
 ![Catalogue de quiz EasyPZ](https://raw.githubusercontent.com/AlexisLD-DEV/easypz/main/docs/screenshots/gallery-desktop.png)
 
-### Écho — veille d'avis clients pour les commerces
+### Écho Avis — veille d'avis clients pour les commerces
 Collecte les avis des commerces de Rouen, les analyse et rédige des brouillons de réponse qu'un
 humain peut envoyer. Une page publique et une API qui traite le formulaire de contact.
 
