@@ -31,6 +31,17 @@ relais est un serveur Python sans dépendance, rotation de modèles et quota mes
 
 ## Autres projets
 
+### Echo Show Hub — un Echo Show 5 transformé en tableau de bord
+Un écran tactile de 5 pouces détourné de son usage d'enceinte : un kiosque maison affiche 25
+applications — suivi des agents en direct, pilotage du PC, promenade 3D dans les rues de Rouen,
+douze scènes pixel art — pilotées par Telegram et par un pont Python sans aucune dépendance.
+Aucun port ouvert sur l'appareil, un état persistant en JSON, et 33 500 lignes documentées de bout
+en bout.
+
+[Dépôt](https://github.com/AlexisLD-DEV/echo-show) · [Documentation](https://github.com/AlexisLD-DEV/echo-show/tree/main/docs)
+
+![Le menu d'accueil](https://raw.githubusercontent.com/AlexisLD-DEV/echo-show/main/docs/screenshots/launcher.png)
+
 ### EasyPZ — plateforme de quiz d'anglais pour les classes
 Catalogue, mode entraînement, espace enseignant et sessions en direct avec correction immédiate.
 React 19 et TypeScript en mode strict, Cloudflare Workers avec D1 et R2, tests de bout en bout avec
@@ -87,7 +98,8 @@ interfaces, data and automation through APIs, deployment measured rather than as
 
 Featured: [thinky](https://github.com/AlexisLD-DEV/thinky) — a thinking chamber where a glass agent
 answers 520 moral dilemmas, built as a single-file three.js page served by a dependency-free Python
-relay. Public repositories also include [EasyPZ](https://github.com/AlexisLD-DEV/easypz), an English
-quiz platform for schools.
+relay. Public repositories also include [Echo Show Hub](https://github.com/AlexisLD-DEV/echo-show),
+an Echo Show 5 turned into a self-hosted dashboard with 25 apps and no inbound port, and
+[EasyPZ](https://github.com/AlexisLD-DEV/easypz), an English quiz platform for schools.
 
 </details>
