@@ -6,7 +6,7 @@ Je fais passer un produit web d'un brief écrit à quelque chose que les gens ut
 interface en React et TypeScript, données et automatisation par API, mise en ligne mesurée plutôt
 que supposée.
 
-[Portfolio](https://alexisld.fr) · [LinkedIn](https://www.linkedin.com/in/ledeunf/) · [contact@alexisld.fr](mailto:contact@alexisld.fr)
+[Portfolio](https://alexisld.fr) · [LinkedIn](https://www.linkedin.com/in/ledeunf/) · [alexis@seinedev.fr](mailto:alexis@seinedev.fr)
 
 ---
 
@@ -86,7 +86,7 @@ Toutes les fiches projet : [alexisld.fr/projets](https://alexisld.fr/projets/)
 
 ## Contact
 
-[contact@alexisld.fr](mailto:contact@alexisld.fr) · [alexisld.fr](https://alexisld.fr) · Rouen, France
+[alexis@seinedev.fr](mailto:alexis@seinedev.fr) · [alexisld.fr](https://alexisld.fr) · Rouen, France
 
 ---
 
