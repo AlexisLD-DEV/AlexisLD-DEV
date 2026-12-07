@@ -23,9 +23,9 @@ La page est **un seul fichier HTML** de 1,24 Mo : scène three.js (8 draw calls,
 post-passes), avatar de verre, panneau mural 3D, atlas de 97 glyphes dessiné pour l'occasion. Le
 relais est un serveur Python sans dépendance, rotation de modèles et quota mesurés.
 
-[thinky.fr](https://thinky.fr) · [Code source](https://github.com/AlexisLD-DEV/thinky)
+[Découvrir Thinky](https://thinky.pages.dev/)
 
-![La chambre de pensée](https://raw.githubusercontent.com/AlexisLD-DEV/thinky/master/docs/captures/hero.jpg)
+[![Thinky — la chambre de pensée et son agent de verre](screenshots/thinky-chambre.png)](https://thinky.pages.dev/)
 
 ---
 
@@ -63,8 +63,6 @@ progression en React et TypeScript.
 
 [Fiche projet](https://alexisld.fr/projets/pokerush/)
 
-Toutes les fiches projet : [alexisld.fr/projets](https://alexisld.fr/projets/)
-
 ---
 
 ## Ma façon de travailler
@@ -96,7 +94,7 @@ Toutes les fiches projet : [alexisld.fr/projets](https://alexisld.fr/projets/)
 I take web products from a written brief to something people actually use: React and TypeScript
 interfaces, data and automation through APIs, deployment measured rather than assumed.
 
-Featured: [thinky](https://github.com/AlexisLD-DEV/thinky) — a thinking chamber where a glass agent
+Featured: [thinky](https://thinky.pages.dev/) — a thinking chamber where a glass agent
 answers 520 moral dilemmas, built as a single-file three.js page served by a dependency-free Python
 relay. Public repositories also include [Echo Show Hub](https://github.com/AlexisLD-DEV/echo-show),
 an Echo Show 5 turned into a self-hosted dashboard with 25 apps and no inbound port, and
