@@ -6,6 +6,10 @@ Je fais passer un produit web d'un brief écrit à quelque chose que les gens ut
 interface en React et TypeScript, données et automatisation par API, mise en ligne mesurée plutôt
 que supposée.
 
+À Rouen ou à distance, j'automatise les tâches répétitives avec n8n et j'intègre l'IA quand elle répond
+à un besoin précis. La [simulation locale de QRamen](https://alexisld.fr/projets/qramen/#demo) montre le
+parcours d'une commande, du QR de table aux écrans cuisine et salle.
+
 [Portfolio](https://alexisld.fr) · [LinkedIn](https://www.linkedin.com/in/ledeunf/) · [alexis@seinedev.fr](mailto:alexis@seinedev.fr)
 
 ---
